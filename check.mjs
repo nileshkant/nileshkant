@@ -12,7 +12,9 @@ try {
     const url = new URL(r.request().url());
     if (url.hostname !== "test.local") return r.abort();
     return r.fulfill({
-      path: "dist" + (url.pathname === "/" ? "/index.html" : url.pathname),
+      path:
+        "node_modules/.city-test" +
+        (url.pathname === "/" ? "/index.html" : url.pathname),
     });
   });
   const media = [];
@@ -35,7 +37,7 @@ try {
       45,
     );
   }
-  await p.goto("https://test.local/");
+  await p.goto("https://test.local/city.html");
   await p.evaluate(() => document.fonts.ready);
   for (const [width, height] of [
     [1440, 900],

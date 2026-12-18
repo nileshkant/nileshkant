@@ -1,657 +1,385 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
+    <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Nilesh Kant · Senior Software Engineer, Trading and AI</title>
-    <meta
-      name="description"
-      content="Senior software engineer on Charles Schwab’s thinkorswim web. React, real-time trading UIs and AI agents for code. Explore my work as four 3D cities."
-    />
+    <title>Nilesh Kant · Senior Software Engineer</title>
+    <meta property="og:image" content="https://nileshkant.com/kit-share.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/kit.svg" />
+    <meta name="theme-color" content="#fff4dc" />
     <meta
       property="og:title"
-      content="Nilesh Kant · Walk around my portfolio"
+      content="Nilesh Kant · Senior Software Engineer"
     />
     <meta
       property="og:description"
-      content="Senior software engineer working on React and TypeScript trading platforms, AI developer tools and games."
+      content="Trading platforms, AI agents, creative tools and games. Meet Kit and explore my work."
     />
-    <meta property="og:image" content="https://nileshkant.com/share.jpg" />
-    <link rel="icon" href="/lantern.svg" />
-    <link rel="stylesheet" href="/style.css" />
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Nilesh Kant",
-        "jobTitle": "Senior Software Engineer",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "New Delhi",
-          "addressCountry": "IN"
-        },
-        "url": "https://nileshkant.com",
-        "sameAs": [
-          "https://github.com/nileshkant",
-          "https://linkedin.com/in/nilesh-kant-89878384",
-          "https://youtube.com/@theFaultCo"
-        ],
-        "knowsAbout": [
-          "React",
-          "TypeScript",
-          "Trading platforms",
-          "AI agents",
-          "AI code review",
-          "MCP",
-          "Three.js",
-          "Godot"
-        ]
-      }
-    </script>
-    <noscript
-      ><style>
-        article {
-          display: block;
-          margin: auto;
-          max-width: 800px;
-          padding: 20px;
-        }
-        header,
-        footer,
-        #intro,
-        button,
-        form {
-          display: none;
-        }
-        body:before {
-          background: #101539;
-        }
-      </style></noscript
-    >
+    <meta
+      name="description"
+      content="Nilesh Kant, senior software engineer in New Delhi. Explore my trading platforms, AI agents, creative tools and games with Kit."
+    />
+    <link rel="stylesheet" href="/kit.css" />
   </head>
   <body>
-    <header>
-      <a class="brand" href="./"
-        ><img src="/lantern.svg" alt="" />City Lights</a
-      >
-      <nav>
-        <button id="night" aria-label="Switch to night" title="Switch to night">
-          <i data-lucide="moon"></i><i data-lucide="sun"></i>
-        </button>
-        <button id="sound" aria-label="Sound off" title="Sound off">
-          <i data-lucide="volume-x"></i></button
-        ><button id="map" aria-label="Open the map">
-          <i data-lucide="map"></i><span>Map</span></button
-        ><button id="mode">
-          <i data-lucide="briefcase-business"></i>Recruiter mode
-        </button>
-      </nav>
-    </header>
-    <div id="preparing" role="status">
-      <img src="/lantern.svg" alt="" />Preparing the city
-    </div>
-    <main id="intro">
-      <div id="welcome">
-        <div class="eyebrow">
-          <b aria-hidden="true">✦</b> Senior Software Engineer
+    <main>
+      <section id="home">
+        <nav>
+          <a class="logo" href="#home" aria-label="Nilesh Kant">nk</a>
+          <div>
+            <a href="#work">Work</a><a href="#career">Career</a
+            ><a href="#about">About</a
+            ><a class="nav-resume" href="/Nilesh-Kant.pdf">Résumé</a>
+          </div>
+          <a class="pill" href="#hello">Say hello ↗</a>
+        </nav>
+        <h1>Nilesh Kant</h1>
+        <div class="intro">
+          <strong>Senior software <br />engineer</strong>I build trading
+          platforms, AI agents, creative tools and games.
         </div>
-        <h1>Nilesh <em>Kant</em><span>.</span></h1>
-        <p>Trading platforms, developer tools<br />and real-time games.</p>
-        <div class="actions">
-          <button class="primary" id="start">
-            <i data-lucide="compass"></i>Explore the city</button
-          ><a class="button" download href="/Nilesh-Kant.pdf"
-            >Résumé <i data-lucide="arrow-up-right"></i
-          ></a>
+        <div class="note">
+          <span>Drag for skills!</span
+          ><svg
+            viewBox="0 0 160 85"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="4"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path
+              d="M145 6C130 62 56 59 76 29C97 8 111 89 10 62L31 51M10 62L27 80"
+            />
+          </svg>
         </div>
-      </div>
-      <section id="story" aria-live="polite" hidden>
-        <div class="eyebrow"></div>
-        <h2></h2>
-        <p></p>
-        <div class="actions">
-          <button class="primary" id="continue"></button>
-          <button class="button" id="walkHere">Walk here</button>
-        </div>
+        <button
+          class="kit"
+          aria-label="Play with Kit. Drag or press to reveal skills."
+        ></button>
+        <a class="down" href="#work">↓ &nbsp; Selected work</a>
       </section>
-    </main>
-    <footer>
-      <div class="social">
-        <a href="https://github.com/nileshkant" aria-label="GitHub"
-          ><i data-lucide="github"></i></a
-        ><a
-          href="https://linkedin.com/in/nilesh-kant-89878384"
-          aria-label="LinkedIn"
-          ><i data-lucide="linkedin"></i></a
-        ><a href="mailto:nileshkant10@gmail.com" aria-label="Email"
-          ><i data-lucide="mail"></i
-        ></a>
-      </div>
-      <button id="tour">
-        <span aria-hidden="true"><i></i><i></i><i></i><i></i></span
-        ><strong>Follow my journey</strong>
-      </button>
-      <div class="citynav">
-        <button id="previous" aria-label="Previous city">‹</button
-        ><button id="flights" title="Choose a city or flight">
-          <i data-lucide="plane"></i
-          ><span id="location">New Delhi</span></button
-        ><button id="next" aria-label="Next city">›</button>
-      </div>
-      <button id="count" aria-label="Travel progress and achievements">
-        <img src="/lantern.svg" alt="" /><span>0 / 8 stops visited</span
-        ><span class="trail" aria-hidden="true"></span>
-      </button>
-    </footer>
-    <dialog id="destinations" aria-labelledby="destination-title">
-      <div class="top">
-        <small>City Lights · Flights</small
-        ><button id="dismiss" aria-label="Close flights">✕</button>
-      </div>
-      <h2 id="destination-title">Four cities, one journey</h2>
-      <div id="cities"></div>
-    </dialog>
-    <dialog id="routes" aria-labelledby="ride-title">
-      <div class="top">
-        <small>City Lights · Taxi</small
-        ><button id="cancel" aria-label="Close">✕</button>
-      </div>
-      <h2 id="ride-title">Where to?</h2>
-      <p>Choose a stop for a ride through the city.</p>
-      <div id="stops"></div>
-    </dialog>
-    <div id="world" hidden>
-      <button id="taxi"><i data-lucide="car-taxi-front"></i>Call taxi</button>
-      <button id="browse">Browse buildings ↓</button>
-      <div id="buildingTip" hidden></div>
-      <div id="streetNav">
-        <button id="leaveStreet">← Walk</button>
-        <div id="streetBar">
-          <button id="streetPrev" aria-label="Previous building">‹</button>
-          <button id="shopLabel"></button>
-          <button id="streetNext" aria-label="Next building">›</button>
-        </div>
-        <div id="stations"></div>
-      </div>
-      <div id="ticket" role="status"></div>
-      <button id="chapter">My story</button>
-      <div id="controls">WASD to walk　·　Drag to look　·　Shift to run</div>
-      <div id="stick"><div></div></div>
-      <button id="hint">Walk to a sign or open the map</button>
-    </div>
-    <article>
-      <section>
-        <img
-          class="portrait"
-          alt="Illustrated city explorer"
-          src="/portrait.webp"
-          loading="lazy"
-          width="136"
-          height="136"
-        />
-        <small>Based in New Delhi, India</small>
-        <h1>Nilesh <em>Kant</em><span>.</span></h1>
-        <h2>Senior Software Engineer</h2>
-        <p>
-          I’m a frontend and full-stack engineer with nine years of experience
-          in capital markets, banking and payments.
-        </p>
-        <p>
-          I’ve built React and TypeScript products for Charles Schwab, PayPal,
-          DBS digibank and Vodafone UK. I lead five engineers on thinkorswim web
-          and keep test coverage at 85% or above. I also build AI agents that
-          implement Jira stories and review pull requests across several models.
-        </p>
-        <p>
-          Outside work I’m building Glowhall, a multiplayer Android game, and
-          CreativeShelf, an open-source desktop app with a local MCP server.
-        </p>
-        <div class="actions">
-          <a class="button primary" download href="/Nilesh-Kant.pdf"
-            >Download résumé</a
-          ><a class="button" href="#contact">Say hello</a>
+      <section id="work" class="project">
+        <button class="kit" aria-label="Print trading skills"></button>
+        <article>
+          <small>Charles Schwab · via Iris Software</small>
+          <h2>thinkorswim<br />web</h2>
+          <h3>A trading desk that travels.</h3>
+          <p>
+            I lead five engineers on a web platform used by hundreds of
+            thousands of traders. I built the service integration that keeps
+            each trader’s layout with them across devices.
+          </p>
+          <aside class="ai-work">
+            <small>Current work / AI engineering</small>
+            <p>
+              My coding agent cut time on routine tasks by
+              <strong>30–60%</strong>. It reads Jira and Confluence through MCP,
+              applies our coding standards and checks its changes.
+            </p>
+            <p class="tool-line">
+              <b>My toolkit</b> · Claude Code, Codex, Google Antigravity and
+              GitHub Copilot Enterprise
+            </p>
+            <details class="toolbox">
+              <summary>How I use AI</summary>
+              <div>
+                <h4>Day-to-day coding</h4>
+                <p>
+                  I use GitHub Copilot Enterprise daily for code, tests,
+                  refactoring and reviews. With Claude Code and OpenAI Codex, I
+                  can give a terminal agent a focused task and ask it to run the
+                  relevant checks.
+                </p>
+                <h4>CLI agents &amp; skills</h4>
+                <p>
+                  I write reusable instructions and custom skills for terminal
+                  agents. For Glowhall, I created 20 skills covering planning,
+                  development, testing and review.
+                </p>
+                <h4>Context &amp; verification</h4>
+                <p>
+                  I connect agents to project context with MCP servers. My
+                  GitHub reviewer checks pull requests for bugs, security issues
+                  and code quality. Multiple models can cross-check findings,
+                  suggest fixes and score merge readiness.
+                </p>
+              </div>
+            </details>
+          </aside>
+          <details class="notes">
+            <summary>Inside the project</summary>
+            <div>
+              <h4>From a browser to an account</h4>
+              <p>
+                A layout saved in local storage belonged to one browser. I moved
+                preferences to a server-side service so traders can set up a
+                workspace once and return to it in another session or on a
+                different machine.
+              </p>
+              <h4>Testing the trading day</h4>
+              <p>
+                Our React interface handles live prices and orders. We use Vite,
+                Redux Toolkit and styled-components with Java services built
+                using Maven. SonarQube checks each build against our 85% unit
+                coverage floor. I also helped move end-to-end tests from Cypress
+                to Playwright.
+              </p>
+              <h4>Switching environments</h4>
+              <p>
+                I built a Chrome extension that remembers each developer’s
+                preferences locally and lets them switch environments in one
+                click.
+              </p>
+            </div>
+          </details>
+        </article>
+      </section>
+      <section id="creativeshelf" class="project">
+        <button class="kit" aria-label="Print CreativeShelf skills"></button>
+        <article>
+          <small>Open source · Public beta</small>
+          <h2>CreativeShelf</h2>
+          <h3>Find the sound you almost remember.</h3>
+          <p>
+            I built a desktop sound library for editors. Type a rough filename,
+            audition the results and clip the part you need, even offline.
+          </p>
+          <details class="notes">
+            <summary>Inside the project</summary>
+            <div>
+              <h4>One search across folders</h4>
+              <p>
+                CreativeShelf indexes folders in place. Editors can search
+                through typos, tag a take, save a favourite or add a comment
+                without moving the source files. Clipping leaves the original
+                audio untouched.
+              </p>
+              <h4>When a drive goes offline</h4>
+              <p>
+                Sound IDs are independent of the folder’s root path. The library
+                retains metadata when a drive disconnects, so a missing source
+                doesn’t erase the work of organising it.
+              </p>
+              <h4>Optional AI search</h4>
+              <p>
+                Agent access is off by default. Enable it and a local MCP server
+                gives agents the same search services and validation as the
+                desktop interface.
+              </p>
+              <h4>Shipping the app</h4>
+              <p>
+                I built the app with Rust, Tauri and Vite, added Playwright
+                tests and packaged installers for macOS, Windows and Linux. The
+                MIT-licensed project spans 260+ commits.
+              </p>
+              <a href="https://github.com/nileshkant/AI-editing-asset-organiser"
+                >Explore the code ↗</a
+              >
+            </div>
+          </details>
+          <a
+            class="side-link"
+            href="https://nileshkant.github.io/AI-editing-asset-organiser/"
+            >Get the app ↗</a
+          >
+        </article>
+      </section>
+      <section id="glowhall" class="project">
+        <button class="kit" aria-label="Print Glowhall skills"></button>
+        <article>
+          <small>Android · In development</small>
+          <h2>Glowhall</h2>
+          <h3>Two players. One source of truth.</h3>
+          <p>
+            I’m building a real-time strategy game where each player’s phone
+            proposes a move and a dedicated server decides if it’s legal.
+          </p>
+          <details class="notes" name="game">
+            <summary>Inside the project</summary>
+            <div>
+              <h4>One referee per match</h4>
+              <p>
+                A headless Godot 4 server runs each duel in Docker. It checks
+                moves against the game state, so a modified client can’t simply
+                declare its own result.
+              </p>
+              <h4>Before and after a duel</h4>
+              <p>
+                I built login, matchmaking, rewards and leaderboards with
+                TypeScript, Nakama and PostgreSQL. Godot and GDScript handle the
+                game itself.
+              </p>
+              <h4>How I build it</h4>
+              <p>
+                Across 800+ commits, I’ve used Claude Code with 20 custom skills
+                for planning, implementation, tests and review. GitHub Actions
+                runs continuous integration.
+              </p>
+            </div>
+          </details>
+          <details class="trailer" name="game">
+            <summary id="play">▶ &nbsp; Watch trailer</summary>
+            <video
+              aria-label="Glowhall trailer"
+              controls
+              playsinline
+              preload="none"
+              poster="/glowhall-16x9.jpg"
+              src="/glowhall-16x9.mp4"
+            ></video>
+          </details>
+        </article>
+        <div
+          class="cast-stage"
+          role="img"
+          aria-label="Windup, Pebble and Imp playing chase"
+        ></div>
+      </section>
+      <section id="career">
+        <div class="ledger">
+          <header><small>2017 — Present</small><span>nk</span></header>
+          <h2>Work history</h2>
+          <div class="labels">
+            <small>Employer &amp; role</small><small>Clients</small>
+          </div>
+          <details>
+            <summary data-cue="trend">
+              <span
+                >Iris Software<em>Senior Engineer, Delivery</em
+                ><time>May 2023 – Present · New Delhi</time></span
+              ><strong>Charles Schwab</strong>
+            </summary>
+            <div>
+              <p>
+                <b>Charles Schwab · USA</b> I lead a five-person team on
+                thinkorswim web. Alongside the trading interface, I built a
+                Chrome extension for one-click environment switching and agents
+                for implementation and code review.
+              </p>
+              <a href="#work">Read about thinkorswim ↗</a>
+            </div>
+          </details>
+          <details>
+            <summary data-cue="tag">
+              <span
+                >Genpact Headstrong Capital Markets<em>Lead Consultant</em
+                ><time>Jul 2021 – Apr 2023 · Bengaluru</time></span
+              ><strong>PayPal Marketing Operations</strong>
+            </summary>
+            <div>
+              <p>
+                <b>PayPal · USA</b> I built personalised offer pages with React,
+                TypeScript and Contentful. Campaigns reached audiences ranging
+                from a few thousand to several hundred thousand people.
+              </p>
+              <p>
+                I rebuilt the signup eligibility check, cutting drop-off at that
+                step by 30%, and added 300+ Cypress tests to the release
+                pipeline.
+              </p>
+            </div>
+          </details>
+          <details>
+            <summary data-cue="chat">
+              <span
+                >Virtusa<em>Associate Consultant</em
+                ><time>Feb 2020 – Jun 2021 · Bengaluru</time></span
+              ><strong>DBS digibank<br />Vodafone UK</strong>
+            </summary>
+            <div>
+              <p>
+                <b>DBS digibank · Singapore</b> I built a support platform with
+                unified chat and data-heavy tables using React, Redux-Saga and
+                React Native.
+              </p>
+              <p>
+                <b>Vodafone UK</b> I built a portfolio platform for banking
+                partners. The micro-frontends connected to services using
+                GraphQL and Kafka, deployed with Docker and Kubernetes.
+              </p>
+            </div>
+          </details>
+          <details>
+            <summary data-cue="bars">
+              <span
+                >Sakhatech<em>Software Engineer</em
+                ><time>Oct 2017 – Dec 2019 · Bengaluru</time></span
+              ><strong>O3 Securities<br />Knowledge Podium<br />OneDine</strong>
+            </summary>
+            <div>
+              <p>
+                <b>O3 Securities · India</b> For Caret, I built PAN and Aadhaar
+                verification, BillDesk payments and portfolio reporting.
+                Highcharts, D3 and Chart.js helped investors see their holdings
+                and cash flow.
+              </p>
+              <p>
+                <b>Knowledge Podium · India</b> For POD.WORKS, I built a
+                Video.js player for live classes, tagged notes with version
+                history, forums and bookmarks.
+              </p>
+              <p>
+                <b>OneDine · USA</b> I built QR table ordering, cart and
+                split-bill flows with Apple Pay using React and React Native.
+              </p>
+            </div>
+          </details>
+          <div class="kit-track" data-mini="career" aria-hidden="true"></div>
+          <div class="stub"><i></i><small>4 employers · 7 clients</small></div>
         </div>
       </section>
       <section id="about">
-        <img
-          class="portrait"
-          alt="Illustrated city explorer"
-          src="/portrait.webp"
-          loading="lazy"
-          width="136"
-          height="136"
-        />
-        <h2>Hi, I’m Nilesh.</h2>
-        <p>
-          I was born and raised in Patna, Bihar. I studied engineering in
-          Jaipur, started my software career in Bengaluru and now lead a team in
-          New Delhi.
-        </p>
-        <p>
-          I started writing JavaScript professionally in 2017, building
-          portfolio dashboards for a retail wealth-management app. Since then
-          most of my work has lived where money moves fast: a brokerage, a
-          bank's customer support platform, PayPal's signup and campaign pages,
-          and now Charles Schwab's thinkorswim web trading platform.
-        </p>
-        <h3>Why I build games</h3>
-        <p>
-          Trading screens and games have a lot in common. Everything updates in
-          real time, the person in front of the screen is making quick
-          decisions, and a slow or wrong frame actually costs them. That's why I
-          build games on the side, and why this site is one.
-        </p>
-        <h3>Working with AI</h3>
-        <p>
-          I build with AI every day. At work I use GitHub Copilot Enterprise,
-          and I built AI agents for my team: one takes a Jira story, gathers its
-          context and ships it within our coding rules, and one reviews pull
-          requests with several AI models checking each other. On my own
-          projects I use Claude Code with custom skills I write, down to an MCP
-          server so agents can use my own tools.
-        </p>
-        <p>
-          Away from work I run The Fault, a Hinglish YouTube channel about AI
-          and India, and I'm building Glowhall, a real-time strategy game for
-          Android.
-        </p>
-        <p>
-          B.Tech, Electronics and Communication Engineering · Arya College,
-          Jaipur · 2013–2017
-        </p>
-        <div class="actions">
-          <button id="chai">☕ Cutting chai</button
-          ><button id="old">Version 1</button>
-        </div>
+        <article>
+          <small>New Delhi, India</small>
+          <h2>Behind Kit</h2>
+          <p>
+            I’m Nilesh. I’ve spent nine years building software for traders,
+            banks and payment teams. After work, I make games and tools for
+            editors.
+          </p>
+          <p>
+            I studied electronics and communication engineering at Arya College
+            in Jaipur, graduating in 2017.
+          </p>
+          <a class="pill" href="/Nilesh-Kant.pdf">My résumé ↗</a>
+          <details class="notes extras">
+            <summary>More projects</summary>
+            <div>
+              <h4>Open-source starters</h4>
+              <p>
+                <a href="https://github.com/nileshkant/type-express"
+                  >type-express ↗</a
+                >
+                pairs TypeScript with Express.
+                <a href="https://github.com/nileshkant/kafka-microservice"
+                  >kafka-microservice ↗</a
+                >
+                shows how a small service works with Kafka.
+              </p>
+            </div>
+          </details>
+        </article>
+        <figure>
+          <img src="/portrait.webp" alt="Illustrated portrait of Nilesh Kant" />
+          <span data-mini="about" aria-hidden="true"></span>
+          <figcaption>Hi, I’m Nilesh!</figcaption>
+        </figure>
       </section>
-      <section id="work">
-        <h2>Professional experience</h2>
-        <div class="entry">
-          <h3>Iris Software</h3>
-          <p class="connection">New Delhi → United States · Charles Schwab</p>
-          <small
-            >Senior Engineer, Delivery · May 2023 – present · New Delhi</small
-          >
-          <p>
-            I lead five engineers on Charles Schwab’s thinkorswim web platform,
-            used by several hundred thousand traders. We build real-time trading
-            interfaces in React and Redux Toolkit and maintain at least 85% unit
-            test coverage.
-          </p>
-          <p>
-            I built a Jira and Confluence agent that reduced development time on
-            routine tasks by 30–60% and a multi-model reviewer for pull
-            requests.
-          </p>
-          <p><a href="#trading">Explore thinkorswim web →</a></p>
+      <footer id="hello">
+        <h2>Say hello!</h2>
+        <div class="contact-line">
+          <span data-mini="hello" aria-hidden="true"></span
+          ><a class="pill" href="mailto:nileshkant10@gmail.com">Email me ↗</a>
         </div>
-        <div class="entry">
-          <h3>Genpact Headstrong Capital Markets</h3>
-          <p class="connection">
-            Bengaluru → United States · PayPal Marketing Operations
-          </p>
-          <small>Lead Consultant · Jul 2021 – Apr 2023 · Bengaluru</small>
-          <p>
-            Built personalised offer pages for PayPal campaigns in React,
-            TypeScript and Contentful, targeted to customer segments and
-            reaching from a few thousand to several hundred thousand users per
-            campaign.
-          </p>
-          <p>
-            Rebuilt the signup eligibility flow, cutting drop-off at the
-            eligibility step by 30%.
-          </p>
-          <p>
-            Set up end-to-end testing for the marketing pages: 300+ Cypress
-            tests running in CI on every release.
-          </p>
-        </div>
-        <div class="entry">
-          <h3>Virtusa</h3>
-          <p class="connection">
-            Bengaluru → Singapore · DBS<br />Bengaluru → United Kingdom ·
-            Vodafone UK
-          </p>
-          <small>Associate Consultant · Feb 2020 – Jun 2021 · Bengaluru</small>
-          <p>
-            <strong>DBS digibank, Singapore:</strong> built the customer support
-            platform, a universal chat and data-heavy tables, in React,
-            Redux-Saga and React Native.
-          </p>
-          <p>
-            <strong>Vodafone UK:</strong> built a partner portfolio platform for
-            banking partners as micro-frontends over microservices, with
-            GraphQL, Kafka, Docker and Kubernetes.
-          </p>
-        </div>
-        <div class="entry">
-          <h3>Sakhatech</h3>
-          <p class="connection">
-            Bengaluru → India · O3 Securities and Knowledge Podium<br />Bengaluru
-            → United States · OneDine
-          </p>
-          <small>Software Engineer · Oct 2017 – Dec 2019 · Bengaluru</small>
-          <p>
-            <strong>Caret (O3 Securities):</strong> a product that brought
-            portfolio tools once reserved for wealthy and institutional
-            investors to everyday investors. I built onboarding with PAN and
-            Aadhaar verification, BillDesk payments, cash-flow and stock
-            portfolio management, a notification engine and reporting, with
-            complex charts in Highcharts, D3 and Chart.js (October 2017 to
-            September 2018).
-          </p>
-          <p>
-            <strong>Knowledge Podium:</strong> POD.WORKS, an online platform for
-            learning skills and finding jobs. I built a custom video player on
-            Video.js for live classes, notes with tagging and version history,
-            forums and bookmarks (October 2018 to September 2019).
-          </p>
-          <p>
-            <strong>OneDine:</strong> a dining app that suggests what to order,
-            with QR-code table ordering, a cart, bill splitting and Apple Pay,
-            built in React Native and React (from October 2019).
-          </p>
-        </div>
-        <button id="duck" aria-label="Rubber duck">🐤</button>
-      </section>
-      <section id="trading">
-        <h2>thinkorswim web</h2>
-        <p class="connection">
-          Iris Software · New Delhi → Charles Schwab · USA
-        </p>
-        <p>
-          <strong>The platform:</strong> thinkorswim web is Schwab's
-          browser-based trading platform, used by several hundred thousand
-          traders. It has to show live market data, take orders and stay
-          responsive through the whole trading day.
-        </p>
-        <p>
-          <strong>My role:</strong> I'm a frontend developer across every part
-          of the web platform, and I lead a team of five engineers working on
-          it.
-        </p>
-        <p>
-          <strong>Stack:</strong> React, Vite, Redux and Redux Toolkit,
-          styled-components and CSS, on Java and Maven backend services.
-        </p>
-        <h3>Testing a live trading platform</h3>
-        <p>
-          Keep unit test coverage at 85% or above with React Testing Library,
-          enforced in CI through SonarQube quality gates.
-        </p>
-        <p>
-          Contributed to the full migration of end-to-end tests from Cypress to
-          Playwright.
-        </p>
-        <h3>Layouts that travel</h3>
-        <p>
-          Built user preferences end to end, moving saved settings from browser
-          localStorage to a server-side preferences service, so traders keep
-          their layouts across devices and sessions.
-        </p>
-        <h3>From Jira to code review</h3>
-        <p>
-          Designed and built an agentic AI ticket orchestrator for my team. It
-          pulls each story's context and documentation from Jira and Confluence
-          through MCP servers, applies the project's coding rules, design
-          patterns and guardrails, then implements and verifies the story. It
-          cut developer time on routine tasks by 30 to 60%.
-        </p>
-        <p>
-          Built an AI code review agent for pull requests that checks each
-          change against our coding standards for bugs, security issues and code
-          quality. An optional multi-model mode has models from several AI
-          providers cross-check each other's findings, suggest fixes and score
-          the code out of 10 over several rounds, then post a comment with the
-          score, the fixes and a merge recommendation.
-        </p>
-        <p>
-          Built a Chrome extension that gives the team one-click access to the
-          environments we work in, with locally saved preferences.
-        </p>
-        <p>
-          Use GitHub Copilot Enterprise every day for code, tests, refactors and
-          reviews.
-        </p>
-      </section>
-      <section id="projects">
-        <h2>Selected projects</h2>
-        <p>
-          Independent work in developer tools, games and interactive design.
-        </p>
-        <div class="entry">
-          <h3>CreativeShelf</h3>
-          <small>A local-first library for editing assets</small>
-          <p>
-            <strong>The problem:</strong> video editors collect thousands of
-            sound effects and clips across folders and drives, and finding the
-            right one mid-edit takes longer than the edit.
-          </p>
-          <p>
-            <strong>What I built:</strong> an open-source desktop app in Rust
-            and Tauri with a Vite frontend. It indexes your library locally,
-            gives typo-tolerant search, tagging, clipping and offline playback,
-            and keeps your data on your device.
-          </p>
-          <p>
-            <strong>The AI part:</strong> optional AI features, off by default,
-            and a local MCP server so AI agents can search and use the library.
-          </p>
-          <p>
-            <strong>How it's built:</strong> 260+ commits, Playwright tests,
-            installers for macOS, Windows and Linux, MIT licence.
-          </p>
-          <p>
-            <a href="https://github.com/nileshkant/AI-editing-asset-organiser"
-              >View on GitHub</a
-            >
-            ·
-            <a href="https://creativeshelf-studio.nileshknt1.chatgpt.site"
-              >Try it</a
-            >
-          </p>
-        </div>
-        <div class="entry" id="glowhall">
-          <h3>Glowhall</h3>
-          <small>Real-time 1v1 strategy for Android · In development</small>
-          <button id="playTrailer" class="primary">▶ Play trailer</button>
-          <video
-            hidden
-            id="trailer"
-            controls
-            playsinline
-            preload="none"
-            aria-label="Glowhall game trailer"
-          ></video>
-          <noscript
-            ><a href="/glowhall-16x9.mp4">Watch the trailer</a></noscript
-          >
-          <p>
-            <strong>The hard part:</strong> in real-time multiplayer, the client
-            can't be trusted. A headless Godot match server in Docker runs every
-            match and checks each player's move, so the server can reject
-            invalid moves.
-          </p>
-          <p>
-            <strong>Backend:</strong> TypeScript on Nakama with PostgreSQL for
-            login, matchmaking, rewards and leaderboards. CI on GitHub Actions.
-          </p>
-          <p>
-            <strong>How I build it:</strong> with Claude Code and 20 custom
-            agent skills that plan, write, test and review the code. 800+
-            commits so far.
-          </p>
-        </div>
-        <div class="entry">
-          <h3>City Lights</h3>
-          <small>Interactive portfolio · Three.js, JavaScript and Rust</small>
-          <p>
-            I built this walkable portfolio with Three.js, JavaScript and Vite.
-            The same HTML powers the city panels and the accessible one-page
-            résumé.
-          </p>
-        </div>
-        <div class="entry">
-          <h3>Open-source starters</h3>
-          <small>TypeScript and Kafka</small>
-          <p>
-            <a href="https://github.com/nileshkant/type-express"
-              >type-express</a
-            >
-            · TypeScript and Express starter template. 11 stars and 3 forks.
-          </p>
-          <p>
-            <a href="https://github.com/nileshkant/kafka-microservice"
-              >kafka-microservice</a
-            >
-            · Kafka microservice example. 6 stars.
-          </p>
-        </div>
-      </section>
-      <section id="skills">
-        <h2>Technical expertise</h2>
-        <div class="entry">
-          <h3>Frontend</h3>
-          <small>
-            thinkorswim web, PayPal, DBS digibank, Vodafone UK, Caret
-          </small>
-          <p>
-            TypeScript, JavaScript, HTML, React, Redux and Redux Toolkit,
-            Redux-Saga, Vite, styled-components, CSS, micro-frontends, real-time
-            data UIs, Highcharts and D3, React Native
-          </p>
-        </div>
-        <div class="entry">
-          <h3>Testing and quality</h3>
-          <small> thinkorswim web, PayPal, CreativeShelf </small>
-          <p>
-            React Testing Library (85%+ coverage), Playwright, Cypress,
-            SonarQube quality gates, unit and end-to-end testing, CI/CD
-          </p>
-        </div>
-        <div class="entry">
-          <h3>Backend and platform</h3>
-          <small> Vodafone UK, Glowhall, type-express, thinkorswim web </small>
-          <p>
-            Node.js, Express, GraphQL, microservices, Kafka, Docker, Kubernetes,
-            MongoDB, Redis, PostgreSQL, Nakama, GitHub Actions, Maven and
-            working knowledge of Java
-          </p>
-        </div>
-        <div class="entry">
-          <h3>Desktop and games</h3>
-          <small> CreativeShelf, Glowhall </small>
-          <p>Rust and Tauri, Godot 4 (GDScript)</p>
-        </div>
-        <div class="entry">
-          <h3>AI engineering</h3>
-          <small> thinkorswim web team tooling, CreativeShelf, Glowhall </small>
-          <p>
-            GitHub Copilot Enterprise, Claude Code and custom agent skills,
-            agentic coding workflows, AI agents with Jira and Confluence
-            integration, AI code review and multi-model LLM review, MCP servers,
-            local AI search, Chrome extensions
-          </p>
-        </div>
-        <div class="entry">
-          <h3>Domain</h3>
-          <small> Schwab, PayPal, DBS, O3 Securities </small>
-          <p>
-            Retail trading platforms, capital markets, banking, payments and
-            wealth management
-          </p>
-        </div>
-      </section>
-      <section id="channel">
-        <h2>The Fault</h2>
-        <p>
-          I run The Fault (@theFaultCo), a Hinglish YouTube channel about how AI
-          is changing business and everyday life in India. I write, record and
-          edit every episode myself.
-        </p>
-        <p>
-          Explaining a hard idea to someone outside tech is the best test of
-          whether I understand it, and that's the same skill I use every day
-          explaining a design to a team.
-        </p>
-        <button id="watch">▶ Watch the latest episode</button>
-        <a href="https://youtube.com/@theFaultCo">Visit the channel</a>
-      </section>
-      <section id="stats">
-        <h2>Engineering impact</h2>
-        <div class="stats">
-          <div><strong> 2017 </strong> writing production frontend since</div>
-          <div>
-            <strong> 4 </strong> fintech products: Schwab, PayPal, DBS, O3
-            Securities
-          </div>
-          <div><strong> 5 </strong> engineers I lead on thinkorswim web</div>
-          <div><strong> 85%+ </strong> test coverage we hold the line on</div>
-          <div>
-            <strong> 30 to 60% </strong> less developer time on routine stories
-            with the AI agent I built
-          </div>
-          <div>
-            <strong> 1,000+ </strong> commits on Glowhall and CreativeShelf
-          </div>
-          <div>
-            <strong> 20 </strong> custom AI agent skills behind Glowhall
-          </div>
-          <div>
-            <strong> 3 </strong> operating systems CreativeShelf ships to
-          </div>
-        </div>
-        <div id="awards"></div>
-      </section>
-      <section id="contact">
-        <h2>Say hello</h2>
-        <p>
-          I’m always happy to talk about trading UIs, real-time frontends, game
-          servers or building with AI agents.
-        </p>
-        <a href="mailto:nileshkant10@gmail.com">nileshkant10@gmail.com</a>
-        <button id="copy">Copy email</button>
-        <p>
-          <a href="https://linkedin.com/in/nilesh-kant-89878384">LinkedIn</a> ·
-          <a href="https://github.com/nileshkant">GitHub</a> ·
-          <a href="https://youtube.com/@theFaultCo">YouTube</a> ·
-          <a download href="/Nilesh-Kant.pdf">Résumé PDF</a>
-        </p>
-        <form>
-          <input
-            required
-            placeholder="Your name"
-            aria-label="Your name"
-          /><input
-            type="email"
-            required
-            placeholder="Your email"
-            aria-label="Your email"
-          /><select aria-label="Topic">
-            <option>Hiring</option>
-            <option>Collaboration</option>
-            <option>YouTube</option>
-            <option>Just saying hi</option></select
-          ><textarea
-            placeholder="Message"
-            aria-label="Message"
-            required
-          ></textarea
-          ><button class="primary">Open in email app</button>
-        </form>
-      </section>
-    </article>
-    <dialog id="reader" aria-labelledby="place">
-      <div class="top">
-        <small id="place"></small
-        ><button id="close" aria-label="Close"><i data-lucide="x"></i></button>
-      </div>
-      <div id="spread">
-        <aside id="locator"></aside>
-        <div id="panel"></div>
-      </div>
-    </dialog>
-    <div id="toast" role="status" popover="manual"></div>
-    <script type="module" src="/main.js"></script>
+        <nav>
+          <a href="https://github.com/nileshkant">GitHub ↗</a
+          ><a href="https://linkedin.com/in/nilesh-kant-89878384">LinkedIn ↗</a
+          ><a href="#home">Back to top ↑</a>
+        </nav>
+      </footer>
+    </main>
+    <script type="module" src="/kit.js"></script>
   </body>
 </html>
