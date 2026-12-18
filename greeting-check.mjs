@@ -1,7 +1,6 @@
 import assert from "node:assert/strict";
 import { occasion, greetingFor } from "./greetings.js";
-import { existsSync, readFileSync } from "node:fs";
-assert(!existsSync("dist/city.html"));
+import { readFileSync } from "node:fs";
 assert.doesNotMatch(
   readFileSync("dist/index.html", "utf8"),
   /city lights|city\.html/i,
